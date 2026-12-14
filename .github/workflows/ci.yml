@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lançador executável
+        run: chmod +x run.sh extrator.py
+      - name: Testes
+        run: python3 -m unittest discover -s tests -v
+      - name: Demo determinística
+        run: python3 extrator.py demo
+      - name: Gráfico confere byte a byte
+        run: |
+          python3 extrator.py grafico /tmp/grafico-483.svg
+          cmp assets/grafico.svg /tmp/grafico-483.svg
