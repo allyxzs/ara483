@@ -1,0 +1,10 @@
+{
+  "sitio": "Boa Vista",
+  "responsavel": "Maria Clara",
+  "quadras": ["Q3", "Q4"],
+  "pecas": [
+    {"id": "BV-001", "material": "cerâmica", "profundidade_cm": 45},
+    {"id": "BV-002", "material": "quartzo", "profundidade_cm": 52}
+  ],
+  "atualizado_em": "2026-12-14"
+}

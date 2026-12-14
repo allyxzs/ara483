@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diario sitio="Boa Vista">
+  <registro data="2026-12-14" quadra="Q4">
+    <responsavel>Maria Clara</responsavel>
+    <achado material="osso" profundidade_cm="38">conta furada</achado>
+    <nota>Camada de cascalho, sem cerâmica associada.</nota>
+  </registro>
+</diario>
