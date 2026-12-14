@@ -1,0 +1,5 @@
+*.py linguist-language=Python
+*.md linguist-language=Markdown
+*.svg linguist-language=SVG
+*.gif binary
+*.png binary
