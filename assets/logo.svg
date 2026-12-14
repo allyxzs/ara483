@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="18" fill="#c3d9de"/>
+  <path d="M0 78 H240 V240 H0 Z" fill="#3d2b17"/>
+  <path d="M0 118 H240 V162 H0 Z" fill="#a85b2a"/>
+  <path d="M0 162 H240 V200 H0 Z" fill="#d9b878"/>
+  <path d="M0 200 H240 V240 H0 Z" fill="#6f6455"/>
+  <path d="M0 118 q30 -8 60 0 t60 0 t60 0 t60 0 V126 H0 Z" fill="#3d2b17" opacity="0.55"/>
+  <ellipse cx="82" cy="140" rx="34" ry="17" fill="#c1703a" stroke="#7c3f16" stroke-width="3"/>
+  <path d="M62 140 q20 -10 40 0" fill="none" stroke="#7c3f16" stroke-width="3"/>
+  <g transform="rotate(-24 150 92)">
+    <path d="M96 78 L142 84 L142 104 L96 112 L86 95 Z" fill="#e9dcc0" stroke="#b8a888" stroke-width="3"/>
+    <path d="M98 86 L140 90 M96 95 L140 95 M98 104 L140 100" stroke="#b8a888" stroke-width="3"/>
+    <rect x="142" y="82" width="64" height="24" rx="10" fill="#8a6134" stroke="#5d3f1c" stroke-width="3"/>
+  </g>
+  <circle cx="52" cy="64" r="4" fill="#d9b878"/><circle cx="72" cy="50" r="3" fill="#d9b878"/>
+  <circle cx="38" cy="46" r="3" fill="#d9b878"/>
+  <rect x="150" y="176" width="66" height="40" rx="4" fill="#fbf3dd" stroke="#b8a888" stroke-width="2" transform="rotate(-3 183 196)"/>
+  <circle cx="162" cy="196" r="5" fill="#6f6455"/>
+  <text x="174" y="192" font-family="Georgia, serif" font-size="11" fill="#8a4b1f">483</text>
+  <text x="174" y="207" font-family="monospace" font-size="10" fill="#43300f">Q-483</text>
+</svg>

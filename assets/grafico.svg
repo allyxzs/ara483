@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" font-family="Georgia, serif">
+<rect width="820" height="460" fill="#efe3c8"/>
+<text x="40" y="48" font-size="26" fill="#3b2817">ARA 483 Extrator — perfil da demo</text>
+<text x="40" y="74" font-size="14" fill="#6b4e2e">palavras extraídas por documento, uma camada por arquivo</text>
+<rect x="40" y="110" width="740" height="78" fill="#4a3220" opacity="0.16"/>
+<rect x="250" y="132" width="470" height="34" fill="#4a3220"/>
+<text x="52" y="144" font-size="13" fill="#3b2817">camada I · húmus</text>
+<text x="52" y="166" font-size="15" font-weight="bold" fill="#3b2817">caderno.md</text>
+<text x="732" y="155" font-size="16" fill="#3b2817">81 palavras · 9 entidades</text>
+<path d="M268 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M294 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M320 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M346 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M372 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M398 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M424 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M450 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M476 176 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<rect x="40" y="202" width="740" height="78" fill="#a85b2a" opacity="0.16"/>
+<rect x="250" y="224" width="150" height="34" fill="#a85b2a"/>
+<text x="52" y="236" font-size="13" fill="#3b2817">camada II · argila</text>
+<text x="52" y="258" font-size="15" font-weight="bold" fill="#3b2817">inventario.csv</text>
+<text x="412" y="247" font-size="16" fill="#3b2817">26 palavras · 0 entidades</text>
+<rect x="40" y="294" width="740" height="78" fill="#d9b878" opacity="0.16"/>
+<rect x="250" y="316" width="75" height="34" fill="#d9b878"/>
+<text x="52" y="328" font-size="13" fill="#3b2817">camada III · areia</text>
+<text x="52" y="350" font-size="15" font-weight="bold" fill="#3b2817">catalogo.json</text>
+<text x="337" y="339" font-size="16" fill="#3b2817">13 palavras · 5 entidades</text>
+<path d="M268 360 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M294 360 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M320 360 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M346 360 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<path d="M372 360 l7 -9 l7 9 l-7 5 z" fill="#8a4b1f"/>
+<text x="40" y="414" font-size="15" fill="#3b2817">Total: 3 documentos · 120 palavras · 14 entidades</text>
+</svg>
